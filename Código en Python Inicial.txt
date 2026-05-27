@@ -1,0 +1,30 @@
+Código Fuente Inicial:
+
+1.  # Datos iniciales de los empleados
+
+2.  DATOS_EMPLEADOS = [
+3.  {"nombre": "Ana García", "horas": 160, "tarifa": 15.5},
+4.  {"nombre": "Luis Pérez", "horas": "150", "tarifa": 18.0}, # Error 1: Horas como string
+5.  {"nombre": "Marta López", "horas": 165, "tarifa": 12.0}]
+
+6.  TASA_DESCUENTO = 0.15
+
+7.  def calcular_bruto(h, t):
+8.   """Calcula el salario bruto."""
+9.   return h * t + " Bruto" 
+
+10. def calcular_neto(salario_bruto):
+11.  """Calcula el salario neto aplicando el descuento."""
+12.  descuento = salario_bruto * TASA_DESCUENTO_INCORRECTA
+13.  return salario_bruto - descuento
+
+14. def generar_informe(lista_empleados):
+15.  for empleado in lista_empleADOS: # Error 2
+16.   nombre = empleado['nombre_completo'] 
+17.   horas = empleado['horas'] 
+18.   tarifa = empleado['tarifa']
+19.   salario_bruto = calcular_bruto(horas, tarifa)
+20.   salario_neto = calcular_neto(empleado) 
+21.   print(f"Informe de {nombre}: Salario Neto: ${salario_neto:.2f}")
+
+22. generar_informe(DATOS_EMPLEADOS)
